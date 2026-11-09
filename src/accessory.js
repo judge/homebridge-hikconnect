@@ -36,6 +36,10 @@ class HikConnectLockAccessory {
   }
 
   async handleLockTargetStateSet(value) {
+    if (value !== this.Characteristic.LockTargetState.UNSECURED) {
+      return;
+    }
+
     try {
       await this.hikConnectClient.unlock(this.device.serial, this.device.lockChannel, this.device.lockIndex);
 
