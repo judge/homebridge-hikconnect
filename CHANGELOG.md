@@ -1,5 +1,9 @@
 # Change Log
 
+## v1.3.4
+
+* Fixed an issue where setting a lock to secured could send an unlock command. Unlock commands are now sent only for unsecured requests.
+
 ## v1.3.3
 
 * Added Homebridge 2.0 beta compatibility
